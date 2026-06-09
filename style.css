@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family:
+    Segoe UI,
+    Arial,
+    sans-serif;
+  background: linear-gradient(180deg, #0f172a, #071033);
+  color: #e6eef8;
+  min-height: 100vh;
+}
+.container {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 18px;
+}
+header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+header h1 {
+  color: #7dd3fc;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 18px;
+}
+.camera {
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.controls {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px;
+  border-radius: 12px;
+}
+#status {
+  margin-bottom: 10px;
+  color: #cde7ff;
+}
+button {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #10b981;
+  color: #04201a;
+  font-weight: 600;
+  cursor: pointer;
+}
+button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.predictions {
+  margin-top: 12px;
+}
+.predictions h2 {
+  color: #a5f3fc;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+#predList {
+  list-style: decimal inside;
+}
+#predList li {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+footer {
+  text-align: center;
+  margin-top: 18px;
+  color: #9fbad6;
+}
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}

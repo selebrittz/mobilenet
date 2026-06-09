@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MobileNet - Clasificación en vivo</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- TensorFlow.js y MobileNet desde CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.16.0/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0/dist/mobilenet.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>MobileNet — Clasificación en vivo</h1>
+        <p>Proyecto: Parte 2 — Grupo 2</p>
+      </header>
+
+      <main>
+        <section class="camera">
+          <!-- Video de la cámara -->
+          <video id="webcam" autoplay playsinline muted></video>
+          <!-- Canvas opcional para capturar la imagen -->
+          <canvas id="capture" hidden></canvas>
+        </section>
+
+        <section class="controls">
+          <p id="status">Cargando modelo... espere.</p>
+          <button id="classifyBtn" disabled>Clasificar imagen</button>
+          <div class="predictions">
+            <h2>Top 3 predicciones</h2>
+            <ol id="predList"></ol>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Modelo: MobileNet (TensorFlow.js). No requiere entrenamiento.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
