@@ -55,14 +55,5 @@ code .
 
 Ambos trabajan con visión por computadora; MobileNet es más simple de integrar y explicar para un trabajo escolar porque no requiere entrenamiento ni recursos pesados.
 
-## 6) Texto corto para defender oralmente esta Parte 2
 
-"Para la Parte 2 elegimos MobileNet con TensorFlow.js porque cumple la consigna de usar TensorFlow y realizar reconocimiento de objetos, pero sin la complejidad de entrenar un detector desde cero. MobileNet es un modelo preentrenado y ligero que permite clasificar en tiempo real directamente en el navegador, lo que facilita la demostración en clase y el análisis comparativo con Coco-SSD."
 
----
-
-Si querés, puedo:
-
-- Añadir más traducciones de clases al archivo `script.js`.
-- Agregar un control para ajustar la resolución de la cámara o el número de predicciones.
-- Convertir esto a una página que también cargue imágenes desde archivos (si prefieren no usar la cámara).
